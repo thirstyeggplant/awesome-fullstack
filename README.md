@@ -821,6 +821,7 @@ MIT
 - [Enhance CV](http://www.enhancv.com/)
 - [Resume Monk](https://www.resumonk.com/blog/dear-software-engineer-this-is-why-your-resume-was-rejected/)
 - [careercup](https://www.careercup.com/resume)
+- [Doc Tool Shed Résumé Builder](https://doctoolshed.com/resume/) - Draft a résumé and save editable Word and PDF versions without an account.
 
 # Interview Preparation
 - [andreis curated guide](https://github.com/andreis/interview)
